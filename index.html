@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe vs Robot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-robot"></i> Tic-Tac-Toe vs Robot</h1>
+            <p class="subtitle">Mainkan game klasik melawan robot AI</p>
+        </header>
+        
+        <div class="game-info">
+            <div class="player-info player-x active">
+                <div class="player-icon"><i class="fas fa-times"></i></div>
+                <h2>PEMAIN (X)</h2>
+                <p>Menang: <span id="playerScore">0</span></p>
+            </div>
+            
+            <div class="player-info player-o">
+                <div class="player-icon"><i class="far fa-circle"></i></div>
+                <h2>ROBOT (O)</h2>
+                <p>Menang: <span id="robotScore">0</span></p>
+            </div>
+            
+            <div class="player-info draw-info">
+                <div class="player-icon"><i class="fas fa-handshake"></i></div>
+                <h2>SERI</h2>
+                <p><span id="drawScore">0</span></p>
+            </div>
+        </div>
+        
+        <div class="game-container">
+            <div class="game-board" id="gameBoard">
+                <!-- Sel-sel game akan di-generate oleh JavaScript -->
+            </div>
+            
+            <div class="status" id="status">
+                Giliran Anda! Klik kotak untuk memulai.
+            </div>
+            
+            <div class="controls">
+                <div class="difficulty-selector">
+                    <h3>Tingkat Kesulitan Robot</h3>
+                    <div class="difficulty-buttons">
+                        <button class="btn btn-difficulty active" id="easyBtn">Mudah</button>
+                        <button class="btn btn-difficulty" id="hardBtn">Sulit</button>
+                    </div>
+                    <p id="difficultyDesc">Robot akan membuat langkah acak</p>
+                </div>
+                
+                <div class="game-buttons">
+                    <button class="btn btn-new-game" id="newGameBtn">
+                        <i class="fas fa-gamepad"></i> Game Baru
+                    </button>
+                    <button class="btn btn-reset" id="resetBtn">
+                        <i class="fas fa-redo"></i> Reset Skor
+                    </button>
+                </div>
+            </div>
+            
+            <div class="instructions">
+                <p><strong>Cara bermain:</strong> Klik pada kotak kosong untuk menempatkan tanda X. Robot akan otomatis merespons dengan tanda O. Tujuan permainan adalah membuat garis lurus (horizontal, vertikal, atau diagonal) dengan 3 tanda yang sama. Pemenangnya adalah yang pertama membuat garis.</p>
+                <p class="current-turn" id="currentTurn">Giliran saat ini: <span class="turn-player">Pemain (X)</span></p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Dibuat dengan <i class="fas fa-heart" style="color: #f44336;"></i> | Tic-Tac-Toe vs Robot &copy;  2025 </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
